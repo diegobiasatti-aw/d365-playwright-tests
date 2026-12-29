@@ -41,6 +41,7 @@ Respuestas observadas: `200` con "Creación Exitosa de Prospecto" (alta) o "Pros
 Para probar la creación, el DNI no debe existir antes como contacto ni prospecto en QA (hay que eliminarlo).
 
 ## CI (GitHub Actions)
+La ejecución programada está desactivada: el workflow solo corre manualmente (Actions > D365 tests > Run workflow) y requiere cargar los secrets.
 Secrets del repo: `D365_URL`, `D365_APP_ID` y `D365_STORAGE_STATE` (contenido JSON de `.auth/state.json`).
 Para el prospecto en CI agregar también `D365_TEST_DNI` y pasarlo como variable de entorno en el workflow.
 La sesión expira; renovarla periódicamente o usar una cuenta de servicio.
